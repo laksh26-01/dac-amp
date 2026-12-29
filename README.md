@@ -2,7 +2,7 @@
 
 **Status: ongoing, in the design stage.** The main parts are chosen and three cases are drawn in 3D. The circuit board comes next.
 
-This is a pocket DAC (digital-to-analog converter) and headphone amplifier. It plays music over Bluetooth, over USB from a PC, or from a microSD card.
+This is a design for a pocket DAC (digital-to-analog converter) and headphone amplifier. It will play music over Bluetooth, over USB from a PC, or from a microSD card.
 
 ## How it works
 
